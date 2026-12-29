@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Politique de confidentialité — DESO-IA</title>
+  <meta name="description" content="Politique de confidentialité de DESO-IA : renseignements recueillis, utilisation, fournisseurs et vos droits." />
+  <style>
+    /* ── Variables (reprises de index.html) ───────────────────── */
+    :root {
+      --navy:   #1B2D8F;
+      --orange: #F47920;
+      --light:  #F8F9FC;
+      --white:  #FFFFFF;
+      --text:   #1A1A2E;
+      --muted:  #5A5A7A;
+      --border: #E0E4F0;
+      --radius: 10px;
+      --shadow: 0 4px 24px rgba(27,45,143,.08);
+    }
+
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
+    body {
+      font-family: 'Segoe UI', system-ui, -apple-system, sans-serif;
+      background: var(--white);
+      color: var(--text);
+      line-height: 1.65;
+      font-size: 16px;
+    }
+    img { max-width: 100%; height: auto; display: block; }
+    a { color: var(--navy); text-decoration: none; }
+    a:hover { color: var(--orange); }
+
+    .container { max-width: 900px; margin: 0 auto; padding: 0 24px; }
+
+    /* ── Header ────────────────────────────────────────────────── */
+    header {
+      position: sticky; top: 0; z-index: 100;
+      background: var(--white);
+      border-bottom: 1px solid var(--border);
+      box-shadow: 0 2px 12px rgba(27,45,143,.06);
+    }
+    nav {
+      display: flex; align-items: center; justify-content: space-between;
+      padding: 14px 24px; max-width: 1100px; margin: 0 auto; gap: 16px;
+    }
+    .nav-logo img { height: 56px; width: auto; }
+    .back-link {
+      font-weight: 600; font-size: .95rem; color: var(--navy);
+      padding: 7px 16px; border: 1.5px solid var(--navy); border-radius: 6px;
+      transition: background .2s, color .2s;
+    }
+    .back-link:hover { background: var(--navy); color: var(--white); }
+
+    /* ── Content ───────────────────────────────────────────────── */
+    .policy { padding: 56px 0 88px; }
+    .policy h1 {
+      font-size: clamp(1.6rem, 3.5vw, 2.1rem);
+      font-weight: 800; color: var(--navy); margin-bottom: 6px;
+    }
+    .policy .effective {
+      color: var(--muted); font-size: .92rem; margin-bottom: 8px;
+    }
+    .divider { width: 48px; height: 4px; background: var(--orange); border-radius: 2px; margin: 16px 0 32px; }
+    .policy h2 {
+      font-size: 1.25rem; font-weight: 700; color: var(--navy);
+      margin: 36px 0 14px;
+    }
+    .policy p { color: var(--text); margin-bottom: 14px; }
+    .policy ul { margin: 0 0 14px 22px; }
+    .policy li { margin-bottom: 8px; }
+    .policy strong { color: var(--navy); }
+
+    .policy-table {
+      width: 100%; border-collapse: collapse; margin: 18px 0 24px;
+      font-size: .9rem;
+    }
+    .policy-table th {
+      background: var(--navy); color: var(--white);
+      padding: 10px 14px; text-align: left; font-weight: 600;
+    }
+    .policy-table th:first-child { border-radius: 8px 0 0 0; }
+    .policy-table th:last-child { border-radius: 0 8px 0 0; }
+    .policy-table td { padding: 10px 14px; border-bottom: 1px solid var(--border); vertical-align: top; }
+    .policy-table tr:last-child td { border-bottom: none; }
+    .policy-table tr:nth-child(even) td { background: var(--light); }
+
+    .back-bottom { display: inline-block; margin-top: 12px; font-weight: 600; }
+
+    /* ── Footer ────────────────────────────────────────────────── */
+    footer {
+      background: var(--navy); color: rgba(255,255,255,.7);
+      padding: 32px 24px;
+      text-align: center;
+      font-size: .85rem;
+    }
+    footer a { color: var(--orange); }
+
+    @media (max-width: 680px) {
+      .policy { padding: 36px 0 60px; }
+      .policy-table { font-size: .8rem; }
+      .policy-table th, .policy-table td { padding: 8px 10px; }
+      nav { padding: 12px 16px; }
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <nav>
+    <a href="index.html" class="nav-logo" aria-label="DESO-IA">
+      <img src="assets/logo-nav.png" alt="DESO-IA" />
+    </a>
+    <a href="index.html" class="back-link">← Retour à l'accueil</a>
+  </nav>
+</header>
+
+<section class="policy">
+  <div class="container">
+
+    <h1>Politique de confidentialité de DESO-IA</h1>
+    <p class="effective">Version 1.0, en vigueur le 29 décembre 2026</p>
+    <div class="divider"></div>
+
+    <h2>1. Objet</h2>
+    <p>DESO-IA offre des services-conseils, de la formation et de la gestion de projets en intelligence artificielle (IA). Cette politique explique quels renseignements personnels DESO-IA recueille, pourquoi, comment ils sont protégés et quels sont vos droits. Elle s'appuie sur la Loi sur la protection des renseignements personnels dans le secteur privé (RLRQ, chapitre P-39.1).</p>
+
+    <h2>2. Responsable</h2>
+    <p>Jean-Luc Desormiers, dirigeant de DESO-IA, est responsable de la protection des renseignements personnels. Pour toute question, demande ou plainte : <a href="mailto:jld@deso-ia.com">jld@deso-ia.com</a> ou 450 522-6678.</p>
+
+    <h2>3. Renseignements recueillis et utilisation</h2>
+    <table class="policy-table">
+      <thead>
+        <tr><th>Catégorie</th><th>Exemples</th><th>Provenance</th><th>Utilisation</th></tr>
+      </thead>
+      <tbody>
+        <tr><td>Coordonnées d'affaires</td><td>Nom, fonction, entreprise, courriel, téléphone</td><td>Vous, cartes d'affaires, LinkedIn, sites d'entreprises</td><td>Vous joindre et assurer les suivis</td></tr>
+        <tr><td>Historique des échanges</td><td>Dates, sujets et résumés des échanges d'affaires</td><td>Courriels, appels et rencontres</td><td>Répondre aux demandes et préparer des offres de services</td></tr>
+        <tr><td>Courriels reçus à partir du site</td><td>Nom, courriel, contenu du message</td><td>Vous</td><td>Répondre à votre demande</td></tr>
+        <tr><td>Visite du site</td><td>Adresse IP</td><td>Enregistrée par l'hébergeur</td><td>Sécurité du site</td></tr>
+        <tr><td>Transcriptions de rencontres</td><td>Transcription et résumé</td><td>Outil de transcription, avec votre accord</td><td>Garder une trace fidèle; une copie peut vous être remise</td></tr>
+        <tr><td>Documents de mandat</td><td>Documents et données confiés par un client</td><td>Client</td><td>Réaliser le mandat</td></tr>
+        <tr><td>Facturation</td><td>Nom, adresse, montants</td><td>Client</td><td>Facturer et respecter les obligations fiscales</td></tr>
+      </tbody>
+    </table>
+    <p>DESO-IA recueille seulement ce qui est nécessaire à ces fins. Le site n'utilise ni témoin publicitaire ni outil de mesure d'audience. Il ne s'adresse pas aux personnes mineures.</p>
+
+    <h2>4. Consentement et communications commerciales</h2>
+    <p>Vous pouvez refuser la transcription d'une rencontre, demander de ne plus être sollicité ou retirer votre consentement en tout temps, en écrivant au responsable. Le retrait vaut pour l'avenir. DESO-IA n'envoie pas d'infolettre pour le moment.</p>
+
+    <h2>5. Intelligence artificielle</h2>
+    <p>Des outils d'IA aident à rédiger des courriels, à résumer des rencontres et à préparer des documents. Une personne relit chaque message avant l'envoi et chaque livrable avant la remise. Aucune décision à votre sujet n'est prise uniquement par un traitement automatisé.</p>
+
+    <h2>6. Fournisseurs et traitement à l'extérieur du Québec</h2>
+    <p>DESO-IA ne vend ni ne loue de renseignements personnels. Elle utilise les fournisseurs suivants :</p>
+    <table class="policy-table">
+      <thead>
+        <tr><th>Fournisseur</th><th>Service</th><th>Lieu</th></tr>
+      </thead>
+      <tbody>
+        <tr><td>Microsoft</td><td>Courriel, documents, gestion des contacts et aide à la rédaction par l'IA (Microsoft 365)</td><td>Conservation au Canada. Certains traitements par l'IA, y compris chez les sous-traitants de Microsoft (OpenAI et Anthropic), peuvent se faire aux États-Unis ou ailleurs.</td></tr>
+        <tr><td>Granola</td><td>Transcription et résumé de rencontres</td><td>États-Unis</td></tr>
+        <tr><td>Anthropic</td><td>Aide à la conception et à l'entretien des outils internes, avec des données fictives ou des coordonnées d'affaires</td><td>États-Unis ou autres pays</td></tr>
+        <tr><td>GitHub (Microsoft)</td><td>Hébergement de deso-ia.com</td><td>États-Unis ou autres pays</td></tr>
+      </tbody>
+    </table>
+    <p>Avant de communiquer des renseignements personnels à l'extérieur du Québec, DESO-IA évalue les facteurs relatifs à la vie privée.</p>
+
+    <h2>7. Conservation et destruction</h2>
+    <ul>
+      <li><strong>Contacts et échanges</strong> : révisés après 24 mois sans échange, puis supprimés s'ils ne sont plus utiles.</li>
+      <li><strong>Transcriptions de rencontres</strong> : effacées de l'outil de transcription après 3 mois.</li>
+      <li><strong>Documents de mandat et résumés de rencontres</strong> : gardés pendant le mandat, puis selon l'entente avec le client.</li>
+      <li><strong>Facturation</strong> : gardée selon les délais des lois fiscales.</li>
+    </ul>
+
+    <h2>8. Sécurité et incidents</h2>
+    <p>L'accès est limité au responsable et protégé par un compte professionnel. Les données sont chiffrées par les plateformes utilisées. DESO-IA tient un registre des incidents de confidentialité. Si un incident présente un risque de préjudice sérieux, DESO-IA avise rapidement la Commission d'accès à l'information et les personnes touchées.</p>
+
+    <h2>9. Vos droits</h2>
+    <p>Vous pouvez demander l'accès à vos renseignements, leur rectification, leur remise dans un format technologique courant ou, dans les cas prévus par la loi, la fin de leur diffusion ou la désindexation d'un lien. Une réponse écrite est donnée dans les 30 jours. Tout refus est motivé et indique les recours possibles.</p>
+
+    <h2>10. Plaintes et modifications</h2>
+    <p>Adressez votre plainte par écrit au responsable, qui y répond par écrit dans les 30 jours. Vous pouvez aussi vous adresser à la Commission d'accès à l'information du Québec. La version en vigueur de cette politique est publiée sur deso-ia.com, avec sa date.</p>
+
+    <a href="index.html" class="back-bottom">← Retour à l'accueil</a>
+
+  </div>
+</section>
+
+<footer>
+  <span>© 2026 DESO-IA. Tous droits réservés. — <a href="mailto:jld@deso-ia.com">jld@deso-ia.com</a></span>
+</footer>
+
+</body>
+</html>
